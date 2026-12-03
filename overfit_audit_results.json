@@ -1,0 +1,52 @@
+{
+  "criterion": "predictive iff dials<observables (且观测量联锁)",
+  "rows": [
+    {
+      "name": "Starobinsky 暴胀 (framework/65)",
+      "dials": 1,
+      "obs": 2,
+      "verdict": "CLEARED",
+      "expected": "CLEARED",
+      "ok": true
+    },
+    {
+      "name": "表面码阈值 (qec_ftqc)",
+      "dials": 0,
+      "obs": 1,
+      "verdict": "CLEARED",
+      "expected": "CLEARED",
+      "ok": true
+    },
+    {
+      "name": "α=1/137 (framework/16)",
+      "dials": 4,
+      "obs": 1,
+      "verdict": "OVERFIT",
+      "expected": "OVERFIT",
+      "ok": true
+    },
+    {
+      "name": "M_W (framework/09)",
+      "dials": 3,
+      "obs": 1,
+      "verdict": "OVERFIT",
+      "expected": "OVERFIT",
+      "ok": true
+    },
+    {
+      "name": "Λ (framework/102)",
+      "dials": 1,
+      "obs": 1,
+      "verdict": "OVERFIT",
+      "expected": "OVERFIT",
+      "ok": true
+    }
+  ],
+  "tally": {
+    "CLEARED": 2,
+    "OVERFIT": 3
+  },
+  "audit_consistent": true,
+  "errors": [],
+  "note": "CLEARED=规范引用/少旋钮多预言; OVERFIT=逐常数手调, 非预测"
+}
