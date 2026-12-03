@@ -1,0 +1,12 @@
+{
+  "surjectivity": true,
+  "n_targets": 5,
+  "planck_off_by_orders": true,
+  "dex": 17,
+  "higgs_rel_err_pct": 8.2,
+  "negative_control": true,
+  "note": "s=v 无网络内部起源；仅由手调注入",
+  "promotion_blocked": true,
+  "verdict": "Indicator（未收讫且仍有自由旋钮）",
+  "ALL_PASS": true
+}
