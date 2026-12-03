@@ -28,3 +28,6 @@
 
 ## License
 MIT（可商用；见 `LICENSE`）。引用的 SM 结果版权归其原作者。
+
+## 推广：全常数断言审计（以此类推，不另开仓）
+同一判据批量核查所有“涌现某常数”断言，见 `constants_audit.md` / `constants_audit.py`（产 `constants_audit_results.json`，审计自洽）：6 Indicator + 1 Restatement + 1 Circular‑Pending + 3 CLEARED。QEC 表面码/色码/LDPC 阈值因**正确引用已知值**被判 CLEARED —— 审计放行规范引用，不为凑断点而误判。
