@@ -1,0 +1,12 @@
+{
+  "rows": 11,
+  "tally": {
+    "Indicator": 6,
+    "Restatement": 1,
+    "Circular-Pending": 1,
+    "CLEARED": 3
+  },
+  "audit_consistent": true,
+  "errors": [],
+  "note": "'PASS'=审计自洽(含正确放行 CLEARED)，非被审物理成立；升级需标度起源原理+外部收讫"
+}
