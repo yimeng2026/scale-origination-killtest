@@ -31,3 +31,15 @@ MIT（可商用；见 `LICENSE`）。引用的 SM 结果版权归其原作者。
 
 ## 推广：全常数断言审计（以此类推，不另开仓）
 同一判据批量核查所有“涌现某常数”断言，见 `constants_audit.md` / `constants_audit.py`（产 `constants_audit_results.json`，审计自洽）：6 Indicator + 1 Restatement + 1 Circular‑Pending + 3 CLEARED。QEC 表面码/色码/LDPC 阈值因**正确引用已知值**被判 CLEARED —— 审计放行规范引用，不为凑断点而误判。
+
+## 🔗 关联项目（千界花园）
+
+| 项目 | 关系 |
+|---|---|
+| [TOE-SYLVA](https://github.com/yimeng2026/TOE-SYLVA) | framework/09 窄可证伪 pilot |
+
+**完整目录**：[garden-index](https://github.com/yimeng2026/garden-index)
+
+---
+
+**跨线连接层**：[映射表](https://github.com/yimeng2026/garden-crosswalk) · [领域模板](https://github.com/yimeng2026/garden-templates) · [端到端演示](https://github.com/yimeng2026/garden-demo) · [总索引](https://github.com/yimeng2026/garden-index)
