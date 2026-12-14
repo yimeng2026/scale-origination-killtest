@@ -30,13 +30,9 @@
 ## 方法与可复算产物
 
 | 件 | 内容 | 验证 |
-
 |---|---|---|
-
 | `ScaleKill.lean` | 主定理 `fitting_matches_any_value`（∀M ∃(g,s): 2M=g·s，构造子证明）+ `fixed_scale_not_match`（可判定 `decide`）+ `ScaleCertificate` | `lean ScaleKill.lean` → **exit 0、0 sorry、不依赖任何公理** |
-
 | `scale_kill_test.py` | 单射性对照 / 复现 15 数量级偏离 / 负对照（s=v 无内部起源）/ 升级阻断 | `python scale_kill_test.py selftest` → **ALL_PASS=true**，产 `scale_kill_results.json` |
-
 | `REPORT.md` / `RUN_LOG.md` | 结论与逐条复算记录 | — |
 
 
